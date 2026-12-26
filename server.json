@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.rudderdeck/google-search-console-mcp",
+  "title": "Google Search Console MCP Server",
+  "description": "Google Search Console MCP server with 20 tools including 9 built-in SEO diagnostics.",
+  "websiteUrl": "https://rudderdeck.com/mcp/google-search-console",
+  "repository": {
+    "url": "https://github.com/RudderDeck/google-search-console-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/RudderDeck/google-search-console-mcp/releases/download/v1.0.0/google-search-console-mcp.mcpb",
+      "fileSha256": "86f3649a31ffbed7187396c2b925539713a41e19fddda895df6774f8abf30047",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "GSC_CREDENTIALS",
+          "description": "Path, inline JSON, or base64 JSON for Google Service Account or OAuth credentials.",
+          "isSecret": true,
+          "isRequired": false
+        }
+      ]
+    }
+  ]
+}
