@@ -1,0 +1,18 @@
+{
+  "name": "google-search-console",
+  "displayName": "Google Search Console",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for Google Search Console: site management, sitemaps, search analytics, URL inspection, and 9 built-in SEO diagnostics including CTR opportunities, quick wins, cannibalization, content decay, and traffic drop detection.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/google-search-console",
+  "repository": "https://github.com/RudderDeck/google-search-console-mcp",
+  "suggestedPrompts": [
+    "List my verified Google Search Console sites and run a full SEO health diagnosis",
+    "Find quick wins, CTR opportunities, and keyword cannibalization for my site over the last 28 days",
+    "Inspect key URLs for indexing issues and audit submitted sitemaps"
+  ]
+}

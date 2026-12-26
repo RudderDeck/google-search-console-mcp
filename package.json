@@ -1,0 +1,45 @@
+{
+  "name": "google-search-console-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server and Antigravity plugin for the Google Search Console API with 20 tools including 9 built-in SEO diagnostics.",
+  "type": "module",
+  "bin": {
+    "google-search-console-mcp": "./server/index.mjs",
+    "gsc-mcp": "./server/index.mjs",
+    "gsc-auth": "./server/oauth-cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "auth": "node server/oauth-cli.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "google-search-console",
+    "gsc",
+    "seo",
+    "search-analytics",
+    "url-inspection",
+    "antigravity",
+    "claude",
+    "cursor"
+  ],
+  "author": {
+    "name": "RudderDeck",
+    "url": "https://rudderdeck.com"
+  },
+  "homepage": "https://rudderdeck.com/mcp/google-search-console",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RudderDeck/google-search-console-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RudderDeck/google-search-console-mcp/issues"
+  },
+  "license": "MIT"
+}
